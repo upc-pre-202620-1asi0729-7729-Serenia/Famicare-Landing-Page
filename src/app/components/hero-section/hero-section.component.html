@@ -14,7 +14,12 @@
     <div class="site-nav__actions">
       <app-language-switcher></app-language-switcher>
 
-      <a class="button-primary site-nav__cta" href="#acceso">
+      <a
+        class="button-primary site-nav__cta"
+        [href]="appLoginUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         {{ 'nav.cta' | translate }}
         <app-icon name="arrow" [size]="18"></app-icon>
       </a>
@@ -36,9 +41,17 @@
     <div class="mobile-menu" id="mobile-menu">
       <div class="mobile-menu__inner">
         @for (item of navItems; track item.href) {
-          <a class="mobile-menu__link" [href]="item.href" (click)="closeMenu()">{{ item.labelKey | translate }}</a>
+          <a class="mobile-menu__link" [href]="item.href" (click)="closeMenu()">{{
+              item.labelKey | translate
+            }}</a>
         }
-        <a class="button-primary mobile-menu__cta" href="#acceso" (click)="closeMenu()">
+        <a
+          class="button-primary mobile-menu__cta"
+          [href]="appLoginUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          (click)="closeMenu()"
+        >
           {{ 'nav.cta' | translate }}
         </a>
       </div>
@@ -65,7 +78,12 @@
       <p class="hero__lead">{{ 'hero.subheadline' | translate }}</p>
 
       <div class="hero__cta">
-        <a class="button-primary" href="#acceso">
+        <a
+          class="button-primary"
+          [href]="appLoginUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           {{ 'hero.cta' | translate }}
           <app-icon name="arrow" [size]="19"></app-icon>
         </a>

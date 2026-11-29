@@ -1,21 +1,24 @@
-<section class="opensource" id="opensource">
+<section class="opensource" id="empezar">
   <div class="opensource__card">
     <div class="opensource__grid">
-
       <div>
-        <span class="opensource__icon"><app-icon name="code"></app-icon></span>
-        <h2 class="opensource__title">{{ 'opensource.title' | translate }}</h2>
-        <p class="opensource__text">{{ 'opensource.text' | translate }}</p>
+        <span class="opensource__icon"><app-icon name="heart" [size]="20"></app-icon></span>
+        <h2 class="opensource__title">{{ 'ctaBanner.title' | translate }}</h2>
+        <p class="opensource__text">{{ 'ctaBanner.text' | translate }}</p>
       </div>
 
       <div class="opensource__action">
-        <a class="button-dark" href="#acceso">
-          {{ 'opensource.cta' | translate }}
+        <a
+          class="button-dark"
+          [href]="appLoginUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ 'ctaBanner.cta' | translate }}
           <app-icon name="arrow" [size]="19"></app-icon>
         </a>
-        <p class="opensource__note">{{ 'opensource.note' | translate }}</p>
+        <p class="opensource__note">{{ 'ctaBanner.note' | translate }}</p>
       </div>
-
     </div>
   </div>
 </section>
