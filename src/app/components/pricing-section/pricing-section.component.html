@@ -1,0 +1,64 @@
+<section class="pricing section-space" id="planes">
+  <div class="fc-container">
+    <header class="pricing__header">
+      <div class="eyebrow pricing__badge">{{ 'pricing.badge' | translate }}</div>
+      <h2 class="section-title">
+        {{ 'pricing.titleStart' | translate }}
+        <span class="accent-serif accent-teal">{{ 'pricing.titleHighlight' | translate }}</span>
+      </h2>
+      <div class="pricing__divider"></div>
+      <p class="section-copy pricing__subtitle">{{ 'pricing.subtitle' | translate }}</p>
+    </header>
+
+    <div class="pricing__grid">
+      @for (plan of plans; track plan.key) {
+        <article class="plan-card" [class.plan-card--featured]="plan.featured">
+          @if (plan.featured) {
+            <span class="plan-card__pill">{{ 'pricing.popularBadge' | translate }}</span>
+          }
+
+          <div class="plan-card__top">
+            <h3 class="plan-card__name">{{ 'pricing.plans.' + plan.key + '.name' | translate }}</h3>
+            <p class="plan-card__desc">
+              {{ 'pricing.plans.' + plan.key + '.description' | translate }}
+            </p>
+
+            <div class="plan-card__price-row">
+              <span class="plan-card__price">
+                {{ 'pricing.plans.' + plan.key + '.price' | translate }}
+              </span>
+              <span class="plan-card__period">{{ 'pricing.perMonth' | translate }}</span>
+            </div>
+          </div>
+
+          <hr class="plan-card__rule" />
+
+          <ul class="plan-card__features">
+            @for (idx of plan.featureIndices; track idx) {
+              <li class="plan-card__feature">
+                <span class="plan-card__check">
+                  <app-icon name="check" [size]="15"></app-icon>
+                </span>
+                <span>
+                  {{ 'pricing.plans.' + plan.key + '.features.' + idx | translate }}
+                </span>
+              </li>
+            }
+          </ul>
+
+          <a
+            class="plan-card__cta"
+            [class.button-primary]="plan.featured"
+            [class.button-dark]="!plan.featured"
+            [href]="appLoginUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'pricing.cta' | translate }}
+            <app-icon name="arrow" [size]="17"></app-icon>
+          </a>
+        </article>
+      }
+    </div>
+  </div>
+</section>

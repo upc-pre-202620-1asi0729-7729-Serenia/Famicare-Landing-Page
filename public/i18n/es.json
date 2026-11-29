@@ -3,9 +3,10 @@
     "ariaLabel": "Navegación principal",
     "howItWorks": "Cómo funciona",
     "benefits": "Beneficios",
-    "opensource": "Open source",
+    "pricing": "Planes",
     "about": "Nosotros",
-    "cta": "Solicitar acceso",
+    "team": "Equipo",
+    "cta": "Empezar ahora",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "language": "Idioma"
@@ -15,9 +16,9 @@
     "headlineStart": "Cerca de quienes amas,",
     "headlineHighlight": "estés donde estés.",
     "subheadline": "Famicare conecta a las familias con sus adultos mayores mediante ubicación en tiempo real, zonas seguras y alertas oportunas, sin quitarles independencia.",
-    "cta": "Quiero conocer Famicare",
+    "cta": "Empezar ahora",
     "demo": "Ver cómo funciona",
-    "checks": ["Fácil de usar", "Privacidad primero", "Código abierto"],
+    "checks": ["Fácil de usar", "Privacidad primero", "Listo para tu familia"],
     "imageAlt": "Un padre adulto mayor paseando acompañado por su hija",
     "status": {
       "label": "Estado actual",
@@ -103,11 +104,80 @@
       "noticeText": "La red de cuidado ya está al tanto."
     }
   },
-  "opensource": {
-    "title": "Abierto para avanzar juntos.",
-    "text": "Famicare es un proyecto open source en desarrollo. Construimos de forma transparente para que la comunidad pueda revisar, aprender y aportar a una tecnología de cuidado más humana.",
-    "cta": "Quiero participar",
-    "note": "Próximamente compartiremos el repositorio público y la guía de contribución."
+  "pricing": {
+    "badge": "Planes flexibles",
+    "titleStart": "Planes para cada",
+    "titleHighlight": "familia.",
+    "subtitle": "Elige el plan que mejor se adapte al tamaño de tu red de cuidado.",
+    "perMonth": "/ mes",
+    "popularBadge": "MÁS POPULAR",
+    "cta": "Empezar ahora",
+    "plans": {
+      "free": {
+        "name": "Plan Free",
+        "description": "Ideal para comenzar a acompañar a tu familiar con lo esencial.",
+        "price": "S/ 0",
+        "features": [
+          "Límite de 1 adulto mayor",
+          "1 cuidador adicional",
+          "Ubicación en tiempo real y zonas seguras"
+        ]
+      },
+      "plus": {
+        "name": "Plan Plus",
+        "description": "Para familias que coordinan el cuidado entre varios miembros.",
+        "price": "S/ 9.90",
+        "features": [
+          "1 adulto mayor",
+          "10 cuidadores adicionales",
+          "Ubicación en tiempo real, zonas seguras y alertas"
+        ]
+      },
+      "premium": {
+        "name": "Plan Premium",
+        "description": "Cobertura total sin límites de integrantes en tu red familiar.",
+        "price": "S/ 18.90",
+        "features": [
+          "1 adulto mayor",
+          "Cuidadores adicionales ilimitados",
+          "Ubicación en tiempo real, zonas seguras y alertas"
+        ]
+      }
+    }
+  },
+  "gallery": {
+    "badge": "Vistazo a la plataforma",
+    "titleStart": "Explora Famicare",
+    "titleHighlight": "por dentro.",
+    "subtitle": "Conoce las pantallas principales de nuestra aplicación web diseñadas para acompañar con claridad.",
+    "zoomHint": "Clic para ampliar",
+    "closeModal": "Cerrar vista previa",
+    "items": [
+      {
+        "title": "Mapa y ubicación en tiempo real",
+        "caption": "Visualiza la ubicación actual de tu familiar y el estado de su dispositivo al instante."
+      },
+      {
+        "title": "Configuración de zonas seguras",
+        "caption": "Crea perímetros personalizados alrededor del hogar o lugares frecuentes."
+      },
+      {
+        "title": "Historial de alertas y avisos",
+        "caption": "Revisa notificaciones oportunas de salida de zona o botón de ayuda."
+      },
+      {
+        "title": "Gestión de red de cuidado",
+        "caption": "Administra los permisos y roles de todos los cuidadores vinculados."
+      }
+    ]
+  },
+  "demoVideo": {
+    "badge": "Demostración",
+    "titleStart": "Mira Famicare",
+    "titleHighlight": "en acción.",
+    "subtitle": "Descubre cómo funciona nuestra plataforma paso a paso.",
+    "mockupTitle": "Video demostrativo de Famicare",
+    "mockupHint": "Cargando video..."
   },
   "aboutTeam": {
     "badge": "Creado por Serenia",
@@ -123,34 +193,35 @@
       "text": "Ser referentes de cuidado conectado en Latinoamérica."
     }
   },
-  "contact": {
-    "badge": "Acceso anticipado",
-    "titleStart": "Sé parte de una nueva forma de",
-    "titleHighlight": "estar cerca.",
-    "subtitle": "Déjanos tu correo para conocer los avances del proyecto, probar las primeras versiones o colaborar con la comunidad.",
-    "email": {
-      "label": "Correo electrónico",
-      "placeholder": "tu@correo.com",
-      "error": "Escribe un correo electrónico válido."
-    },
-    "submit": "Mantenerme al tanto",
-    "sending": "Enviando…",
-    "sendError": "No pudimos enviar tu correo. Inténtalo de nuevo en unos minutos.",
-    "privacy": "Sin spam. Solo avances importantes del proyecto.",
-    "success": {
-      "title": "Gracias por sumarte.",
-      "text": "Te avisaremos cuando haya novedades de Famicare."
+  "team": {
+    "badge": "Nuestro equipo",
+    "titleStart": "Conoce al",
+    "titleHighlight": "equipo.",
+    "subtitle": "Las personas detrás de Serenia y el desarrollo de Famicare.",
+    "rolePlaceholder": "Integrante del equipo",
+    "video": {
+      "badge": "Sobre el equipo",
+      "titleStart": "Conoce nuestra",
+      "titleHighlight": "historia.",
+      "subtitle": "Un mensaje del equipo de Serenia sobre cómo construimos Famicare."
     }
+  },
+  "ctaBanner": {
+    "title": "Empieza a cuidar con tranquilidad hoy mismo.",
+    "text": "Famicare ya está disponible. Crea tu red familiar en minutos, vincula el dispositivo de tu ser querido y mantente cerca estés donde estés.",
+    "cta": "Empezar ahora",
+    "note": "Acceso inmediato desde cualquier navegador."
   },
   "footer": {
     "description": "Tecnología de cuidado y seguridad para acompañar con tranquilidad y respetar la autonomía.",
     "links": {
       "benefits": "Beneficios",
       "howItWorks": "Cómo funciona",
-      "opensource": "Open source",
-      "about": "Serenia"
+      "pricing": "Planes",
+      "about": "Serenia",
+      "team": "Equipo"
     },
-    "copyright": "© {{year}} Serenia. Proyecto académico open source.",
+    "copyright": "© {{year}} Serenia. Todos los derechos reservados.",
     "tagline": "Diseñado con respeto, claridad y cuidado."
   }
 }

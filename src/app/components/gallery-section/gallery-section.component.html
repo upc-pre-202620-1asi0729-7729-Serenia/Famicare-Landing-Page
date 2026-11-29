@@ -1,0 +1,96 @@
+<section class="gallery section-space" id="galeria">
+  <div class="fc-container">
+    <header class="gallery__header">
+      <div class="eyebrow gallery__badge">{{ 'gallery.badge' | translate }}</div>
+      <h2 class="section-title">
+        {{ 'gallery.titleStart' | translate }}
+        <span class="accent-serif accent-teal">{{ 'gallery.titleHighlight' | translate }}</span>
+      </h2>
+      <p class="section-copy gallery__subtitle">{{ 'gallery.subtitle' | translate }}</p>
+    </header>
+
+    <div class="gallery__grid">
+      @for (shot of screenshots; track shot.index) {
+        <article
+          class="shot-card"
+          [class.shot-card--interactive]="!!shot.imageUrl"
+          (click)="openShot(shot)"
+        >
+          <div class="shot-card__window">
+            <div class="shot-card__bar">
+              <div class="shot-card__dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="shot-card__url">{{ shot.routeLabel }}</span>
+              @if (shot.imageUrl) {
+                <span class="shot-card__zoom">{{ 'gallery.zoomHint' | translate }}</span>
+              }
+            </div>
+
+            <div class="shot-card__viewport">
+              @if (shot.imageUrl) {
+                <img
+                  class="shot-card__img"
+                  [src]="shot.imageUrl"
+                  [alt]="'gallery.items.' + shot.index + '.title' | translate"
+                  loading="lazy"
+                />
+              } @else {
+                <div class="shot-card__placeholder">
+                  <div class="shot-card__placeholder-icon">
+                    <app-icon name="location" [size]="24"></app-icon>
+                  </div>
+                  <p class="shot-card__placeholder-text">
+                    Captura {{ shot.index + 1 }} · 16:10
+                  </p>
+                </div>
+              }
+            </div>
+          </div>
+
+          <div class="shot-card__info">
+            <h3 class="shot-card__title">
+              {{ 'gallery.items.' + shot.index + '.title' | translate }}
+            </h3>
+            <p class="shot-card__caption">
+              {{ 'gallery.items.' + shot.index + '.caption' | translate }}
+            </p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+
+  @if (selectedShot(); as active) {
+    <div
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="'gallery.items.' + active.index + '.title' | translate"
+      (click)="closeShot()"
+    >
+      <div class="lightbox__panel" (click)="$event.stopPropagation()">
+        <div class="lightbox__head">
+          <p class="lightbox__title">
+            {{ 'gallery.items.' + active.index + '.title' | translate }}
+          </p>
+          <button
+            type="button"
+            class="lightbox__close"
+            (click)="closeShot()"
+            [attr.aria-label]="'gallery.closeModal' | translate"
+          >
+            <app-icon name="x" [size]="20"></app-icon>
+          </button>
+        </div>
+        <img
+          class="lightbox__img"
+          [src]="active.imageUrl"
+          [alt]="'gallery.items.' + active.index + '.title' | translate"
+        />
+      </div>
+    </div>
+  }
+</section>
