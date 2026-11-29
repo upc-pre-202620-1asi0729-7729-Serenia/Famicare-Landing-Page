@@ -4,11 +4,13 @@ import { HighlightsSectionComponent } from '../highlights-section/highlights-sec
 import { FeaturesSectionComponent } from '../features-section/features-section.component';
 import { HowItWorksSectionComponent } from '../how-it-works-section/how-it-works-section.component';
 import { ClientFeaturesSectionComponent } from '../client-features-section/client-features-section.component';
-import { OpensourceSectionComponent } from '../opensource-section/opensource-section.component';
+import { GallerySectionComponent } from '../gallery-section/gallery-section.component';
+import { DemoVideoSectionComponent } from '../demo-video-section/demo-video-section.component';
+import { PricingSectionComponent } from '../pricing-section/pricing-section.component';
 import { AboutTeamSectionComponent } from '../about-team-section/about-team-section.component';
-import { ContactSection } from '../contact-section/contact-section.component';
+import { TeamSectionComponent } from '../team-section/team-section.component';
+import { OpensourceSectionComponent } from '../opensource-section/opensource-section.component';
 import { FooterSection } from '../footer-section/footer-section.component';
-
 
 @Component({
   selector: 'app-layout',
@@ -18,10 +20,14 @@ import { FooterSection } from '../footer-section/footer-section.component';
     FeaturesSectionComponent,
     HowItWorksSectionComponent,
     ClientFeaturesSectionComponent,
-    OpensourceSectionComponent,
+    GallerySectionComponent,
+    DemoVideoSectionComponent,
+    PricingSectionComponent,
     AboutTeamSectionComponent,
-    ContactSection,
-    FooterSection],
+    TeamSectionComponent,
+    OpensourceSectionComponent,
+    FooterSection,
+  ],
   templateUrl: './layout.html',
   styleUrl: './layout.css',
 })

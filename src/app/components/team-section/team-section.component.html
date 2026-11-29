@@ -1,0 +1,86 @@
+<section class="team section-space" id="equipo">
+  <div class="fc-container">
+    <header class="team__header">
+      <div class="eyebrow team__badge">{{ 'team.badge' | translate }}</div>
+      <h2 class="section-title">
+        {{ 'team.titleStart' | translate }}
+        <span class="accent-serif accent-coral">{{ 'team.titleHighlight' | translate }}</span>
+      </h2>
+      <p class="section-copy team__subtitle">{{ 'team.subtitle' | translate }}</p>
+    </header>
+
+    <div class="team__grid">
+      @for (member of members; track $index) {
+        <article class="member-card">
+          <div class="member-card__avatar">
+            @if (member.photoUrl) {
+              <img
+                class="member-card__photo"
+                [src]="member.photoUrl"
+                [alt]="member.name"
+                loading="lazy"
+              />
+            } @else {
+              <div class="member-card__placeholder" aria-hidden="true">
+                <svg
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+            }
+          </div>
+
+          <h3 class="member-card__name">{{ member.name }}</h3>
+          <p class="member-card__role">
+            {{ member.role || ('team.rolePlaceholder' | translate) }}
+          </p>
+        </article>
+      }
+    </div>
+
+    <div class="video-showcase">
+      <header class="video-showcase__header">
+        <div class="eyebrow video-showcase__badge">{{ 'team.video.badge' | translate }}</div>
+        <h3 class="video-showcase__title">
+          {{ 'team.video.titleStart' | translate }}
+          <span class="accent-serif accent-teal">{{ 'team.video.titleHighlight' | translate }}</span>
+        </h3>
+        <p class="section-copy video-showcase__subtitle">
+          {{ 'team.video.subtitle' | translate }}
+        </p>
+      </header>
+
+      <div class="video-frame">
+        @if (safeVideoUrl(); as embedUrl) {
+          <iframe
+            class="video-frame__iframe"
+            [src]="embedUrl"
+            title="Serenia · About the Team"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        } @else {
+          <div class="video-frame__mockup">
+            <div class="video-frame__play" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+            </div>
+            <p class="video-frame__mockup-title">Video demostrativo de Famicare</p>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

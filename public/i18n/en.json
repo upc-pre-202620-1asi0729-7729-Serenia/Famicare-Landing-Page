@@ -3,9 +3,10 @@
     "ariaLabel": "Main navigation",
     "howItWorks": "How it works",
     "benefits": "Benefits",
-    "opensource": "Open source",
+    "pricing": "Plans",
     "about": "About us",
-    "cta": "Request access",
+    "team": "Team",
+    "cta": "Start now",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Language"
@@ -15,9 +16,9 @@
     "headlineStart": "Close to the people you love,",
     "headlineHighlight": "wherever you are.",
     "subheadline": "Famicare connects families with their older adults through real-time location, safe zones and timely alerts, without taking away their independence.",
-    "cta": "I want to discover Famicare",
+    "cta": "Start now",
     "demo": "See how it works",
-    "checks": ["Easy to use", "Privacy first", "Open source"],
+    "checks": ["Easy to use", "Privacy first", "Ready for your family"],
     "imageAlt": "An older father out for a walk with his daughter",
     "status": {
       "label": "Current status",
@@ -103,11 +104,80 @@
       "noticeText": "The care network is already aware."
     }
   },
-  "opensource": {
-    "title": "Open to move forward together.",
-    "text": "Famicare is an open source project under development. We build transparently so the community can review, learn and contribute to more human care technology.",
-    "cta": "I want to take part",
-    "note": "Soon we will share the public repository and the contribution guide."
+  "pricing": {
+    "badge": "Flexible plans",
+    "titleStart": "Plans for every",
+    "titleHighlight": "family.",
+    "subtitle": "Choose the plan that best fits the size of your care network.",
+    "perMonth": "/ month",
+    "popularBadge": "MOST POPULAR",
+    "cta": "Start now",
+    "plans": {
+      "free": {
+        "name": "Free Plan",
+        "description": "Ideal to start supporting your loved one with the essentials.",
+        "price": "S/ 0",
+        "features": [
+          "Limit of 1 older adult",
+          "1 additional caregiver",
+          "Real-time location and safe zones"
+        ]
+      },
+      "plus": {
+        "name": "Plus Plan",
+        "description": "For families coordinating care across multiple relatives.",
+        "price": "S/ 9.90",
+        "features": [
+          "1 older adult",
+          "10 additional caregivers",
+          "Real-time location, safe zones and alerts"
+        ]
+      },
+      "premium": {
+        "name": "Premium Plan",
+        "description": "Full coverage with unlimited members in your family network.",
+        "price": "S/ 18.90",
+        "features": [
+          "1 older adult",
+          "Unlimited additional caregivers",
+          "Real-time location, safe zones and alerts"
+        ]
+      }
+    }
+  },
+  "gallery": {
+    "badge": "Inside the platform",
+    "titleStart": "Explore Famicare",
+    "titleHighlight": "up close.",
+    "subtitle": "Take a look at our web app's main screens designed for clear daily care.",
+    "zoomHint": "Click to enlarge",
+    "closeModal": "Close preview",
+    "items": [
+      {
+        "title": "Real-time map & location",
+        "caption": "Check your loved one's current location and device status at a glance."
+      },
+      {
+        "title": "Safe zones setup",
+        "caption": "Create custom perimeters around home or frequently visited places."
+      },
+      {
+        "title": "Alerts & activity history",
+        "caption": "Review timely notifications for zone exits or help button triggers."
+      },
+      {
+        "title": "Care network management",
+        "caption": "Manage roles and permissions for every linked caregiver."
+      }
+    ]
+  },
+  "demoVideo": {
+    "badge": "Product demo",
+    "titleStart": "See Famicare",
+    "titleHighlight": "in action.",
+    "subtitle": "Discover how our platform works step by step.",
+    "mockupTitle": "Famicare Product Demo Video",
+    "mockupHint": "Loading video..."
   },
   "aboutTeam": {
     "badge": "Created by Serenia",
@@ -123,34 +193,35 @@
       "text": "To be a reference in connected care across Latin America."
     }
   },
-  "contact": {
-    "badge": "Early access",
-    "titleStart": "Be part of a new way of",
-    "titleHighlight": "staying close.",
-    "subtitle": "Leave us your email to follow the project's progress, try the first versions or collaborate with the community.",
-    "email": {
-      "label": "Email address",
-      "placeholder": "you@email.com",
-      "error": "Enter a valid email address."
-    },
-    "submit": "Keep me posted",
-    "sending": "Sending…",
-    "sendError": "We couldn't send your email. Please try again in a few minutes.",
-    "privacy": "No spam. Only important project updates.",
-    "success": {
-      "title": "Thanks for joining.",
-      "text": "We'll let you know when there's news about Famicare."
+  "team": {
+    "badge": "Our team",
+    "titleStart": "Meet the",
+    "titleHighlight": "team.",
+    "subtitle": "The people behind Serenia and the development of Famicare.",
+    "rolePlaceholder": "Team member",
+    "video": {
+      "badge": "About the team",
+      "titleStart": "Hear our",
+      "titleHighlight": "story.",
+      "subtitle": "A message from the Serenia team on how we built Famicare."
     }
+  },
+  "ctaBanner": {
+    "title": "Start caring with peace of mind today.",
+    "text": "Famicare is now live. Create your family network in minutes, pair your loved one's device, and stay close wherever you are.",
+    "cta": "Start now",
+    "note": "Instant access from any browser."
   },
   "footer": {
     "description": "Care and safety technology to support with peace of mind and respect autonomy.",
     "links": {
       "benefits": "Benefits",
       "howItWorks": "How it works",
-      "opensource": "Open source",
-      "about": "Serenia"
+      "pricing": "Plans",
+      "about": "Serenia",
+      "team": "Team"
     },
-    "copyright": "© {{year}} Serenia. Open source academic project.",
+    "copyright": "© {{year}} Serenia. All rights reserved.",
     "tagline": "Designed with respect, clarity and care."
   }
 }
