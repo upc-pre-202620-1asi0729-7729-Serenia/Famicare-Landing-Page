@@ -31,7 +31,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular app
-        run: npx ng build --configuration production --base-href "/${{ github.event.repository.name }}/"
+        run: npx ng build --configuration production --base-href "/Famicare-Landing-Page/"
 
       - name: Copy index.html to 404.html
         run: cp dist/Famicare-Landing-Page/browser/index.html dist/Famicare-Landing-Page/browser/404.html
