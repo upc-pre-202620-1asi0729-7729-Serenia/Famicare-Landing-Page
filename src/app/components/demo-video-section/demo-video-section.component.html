@@ -1,0 +1,38 @@
+<section class="demo-video section-space" id="demostracion">
+  <div class="fc-container">
+    <header class="demo-video__header">
+      <div class="eyebrow demo-video__badge">{{ 'demoVideo.badge' | translate }}</div>
+      <h2 class="section-title">
+        {{ 'demoVideo.titleStart' | translate }}
+        <span class="accent-serif accent-coral">{{ 'demoVideo.titleHighlight' | translate }}</span>
+      </h2>
+      <p class="section-copy demo-video__subtitle">
+        {{ 'demoVideo.subtitle' | translate }}
+      </p>
+    </header>
+
+    <div class="demo-video__frame">
+      @if (safeVideoUrl(); as embedUrl) {
+        <iframe
+          class="demo-video__iframe"
+          [src]="embedUrl"
+          title="Famicare · Video demostrativo"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      } @else {
+        <div class="demo-video__mockup">
+          <div class="demo-video__play" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="6 4 20 12 6 20 6 4" />
+            </svg>
+          </div>
+          <p class="demo-video__mockup-title">{{ 'demoVideo.mockupTitle' | translate }}</p>
+          <p class="demo-video__mockup-hint">{{ 'demoVideo.mockupHint' | translate }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
