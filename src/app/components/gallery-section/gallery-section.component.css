@@ -1,0 +1,228 @@
+:host {
+  display: block;
+}
+
+.gallery {
+  border-top: 1px solid var(--fc-line);
+}
+
+.gallery__header {
+  max-width: 44rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.gallery__badge {
+  margin-bottom: 1.25rem;
+}
+
+.gallery__subtitle {
+  margin-top: 1rem;
+}
+
+.gallery__grid {
+  display: grid;
+  gap: 2rem;
+  margin-top: 3.75rem;
+}
+
+.shot-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(21, 60, 58, 0.12);
+  border-radius: 1.75rem;
+  background: var(--fc-surface);
+  padding: 1.15rem;
+  box-shadow: 0 24px 55px -34px rgba(21, 60, 58, 0.28);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.shot-card--interactive {
+  cursor: zoom-in;
+}
+
+.shot-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(23, 107, 97, 0.32);
+  box-shadow: 0 30px 65px -32px rgba(21, 60, 58, 0.36);
+}
+
+.shot-card__window {
+  overflow: hidden;
+  border: 1px solid var(--fc-line);
+  border-radius: 1.15rem;
+  background: var(--fc-bg);
+}
+
+.shot-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--fc-line);
+  background: #f0f3ec;
+  padding: 0.6rem 0.9rem;
+}
+
+.shot-card__dots {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.shot-card__dots span {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(21, 60, 58, 0.22);
+}
+
+.shot-card__dots span:first-child {
+  background: var(--fc-coral);
+}
+
+.shot-card__url {
+  color: var(--fc-text-faint);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.shot-card__zoom {
+  border-radius: 999px;
+  background: rgba(23, 107, 97, 0.1);
+  padding: 0.15rem 0.55rem;
+  color: var(--fc-teal);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.shot-card__viewport {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  overflow: hidden;
+  background: var(--fc-mint);
+}
+
+.shot-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 280ms ease;
+}
+
+.shot-card--interactive:hover .shot-card__img {
+  transform: scale(1.02);
+}
+
+.shot-card__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 0.65rem;
+  background: linear-gradient(135deg, var(--fc-mint) 0%, var(--fc-mint-deep) 100%);
+  color: var(--fc-teal);
+}
+
+.shot-card__placeholder-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.shot-card__placeholder-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--fc-text);
+}
+
+.shot-card__info {
+  padding: 1.25rem 0.5rem 0.4rem;
+}
+
+.shot-card__title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--fc-ink);
+}
+
+.shot-card__caption {
+  margin-top: 0.4rem;
+  color: var(--fc-text-muted);
+  font-size: 0.925rem;
+  line-height: 1.6;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: rgba(16, 47, 45, 0.82);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  padding: 1.25rem;
+}
+
+.lightbox__panel {
+  width: 100%;
+  max-width: 72rem;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: var(--fc-surface);
+  box-shadow: 0 35px 90px -20px rgba(0, 0, 0, 0.55);
+}
+
+.lightbox__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--fc-line);
+  padding: 1rem 1.5rem;
+}
+
+.lightbox__title {
+  font-weight: 800;
+  color: var(--fc-ink);
+}
+
+.lightbox__close {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--fc-bg);
+  color: var(--fc-ink);
+}
+
+.lightbox__close:hover {
+  background: var(--fc-mint);
+}
+
+.lightbox__img {
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  background: var(--fc-bg);
+}
+
+@media (min-width: 48rem) {
+  .gallery__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
