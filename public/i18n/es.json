@@ -221,7 +221,136 @@
       "about": "Serenia",
       "team": "Equipo"
     },
+    "legalAriaLabel": "Enlaces legales",
+    "legal": {
+      "terms": "Términos y condiciones",
+      "privacy": "Política de privacidad"
+    },
     "copyright": "© {{year}} Serenia. Todos los derechos reservados.",
     "tagline": "Diseñado con respeto, claridad y cuidado."
+  },
+  "legal": {
+    "backHome": "Volver al inicio",
+    "lastUpdated": "Última actualización: noviembre de 2026",
+    "contactBox": {
+      "title": "¿Tienes alguna consulta sobre estos documentos?",
+      "text": "Escríbenos directamente y el equipo de Serenia te responderá a la brevedad."
+    },
+    "terms": {
+      "metaTitle": "Términos y Condiciones · Famicare",
+      "badge": "Marco legal · Serenia",
+      "titleStart": "Términos y",
+      "titleHighlight": "condiciones.",
+      "subtitle": "Condiciones generales de acceso y uso de la plataforma Famicare, desarrollada por Serenia para el cuidado conectado de adultos mayores.",
+      "intro": "Bienvenido a Famicare. Al registrarte, crear una red de cuidado o utilizar nuestra aplicación web y dispositivos vinculados, aceptas los presentes Términos y Condiciones. Te recomendamos leerlos con detenimiento antes de utilizar el servicio.",
+      "sections": [
+        {
+          "title": "Objeto y alcance del servicio",
+          "paragraphs": [
+            "Famicare es una plataforma tecnológica operada por Serenia que permite a familiares y cuidadores autorizados visualizar la ubicación en tiempo real de un adulto mayor, configurar zonas seguras, consultar el estado del dispositivo IoT vinculado y recibir notificaciones oportunas.",
+            "El servicio está orientado exclusivamente al acompañamiento familiar y la prevención cotidiana dentro de un marco de respeto por la dignidad y autonomía de la persona cuidada."
+          ]
+        },
+        {
+          "title": "Naturaleza no médica y emergencias",
+          "paragraphs": [
+            "Famicare es una herramienta de apoyo y coordinación familiar; no constituye un dispositivo médico certificado ni sustituye la atención sanitaria profesional, el diagnóstico clínico ni los servicios públicos de emergencia (como Policía Nacional, Bomberos o SAMU).",
+            "Ante una emergencia médica o situación de riesgo inminente, el usuario debe contactar de inmediato a los servicios de emergencia locales."
+          ]
+        },
+        {
+          "title": "Registro, red de cuidado y consentimiento",
+          "paragraphs": [
+            "Para utilizar Famicare es necesario crear una cuenta con información veraz y mantener la confidencialidad de las credenciales de acceso. El administrador de la red familiar es responsable de gestionar los permisos de los cuidadores invitados."
+          ],
+          "bullets": [
+            "El titular de la cuenta declara contar con el consentimiento informado del adulto mayor (o de su representante legal conforme a la normativa aplicable) para vincular el dispositivo y compartir su ubicación dentro de la red.",
+            "Queda prohibido utilizar Famicare para rastrear personas sin su conocimiento o autorización legítima.",
+            "Serenia podrá suspender cuentas en las que se detecte un uso indebido, fraudulento o contrario a la ley."
+          ]
+        },
+        {
+          "title": "Planes de suscripción y facturación",
+          "paragraphs": [
+            "Famicare ofrece modalidades de acceso adaptadas a cada familia: Plan Free (sin costo, con 1 adulto mayor y 1 cuidador adicional), Plan Plus (S/ 9.90 al mes, hasta 10 cuidadores adicionales) y Plan Premium (S/ 18.90 al mes, cuidadores adicionales ilimitados)."
+          ],
+          "bullets": [
+            "Los planes de pago se facturan de forma mensual y se renuevan automáticamente salvo cancelación previa antes del siguiente ciclo.",
+            "Cualquier actualización de tarifas será comunicada con anticipación razonable a través de la plataforma o al correo registrado."
+          ]
+        },
+        {
+          "title": "Propiedad intelectual y disponibilidad",
+          "paragraphs": [
+            "El software, código fuente, diseño visual, logotipos, marcas (Serenia y Famicare) y contenidos de la plataforma son propiedad exclusiva de Serenia y están protegidos por la legislación de propiedad intelectual vigente en el Perú.",
+            "La precisión de la ubicación y el envío de alertas dependen de factores externos como cobertura GPS, conectividad móvil, estado de carga del dispositivo y servicios de terceros, por lo que Serenia trabaja continuamente para mantener la alta disponibilidad sin garantizar interrupciones cero."
+          ]
+        },
+        {
+          "title": "Modificaciones y contacto",
+          "paragraphs": [
+            "Serenia puede actualizar estos Términos y Condiciones para reflejar mejoras técnicas o cambios normativos. Para consultas legales, soporte o solicitudes relacionadas con tu cuenta, contáctanos en contacto@serenia.pe."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Política de Privacidad · Famicare",
+      "badge": "Privacidad y datos · Serenia",
+      "titleStart": "Política de",
+      "titleHighlight": "privacidad.",
+      "subtitle": "Cómo recopilamos, protegemos y utilizamos la información de tu familia en Famicare bajo principios de transparencia y confidencialidad.",
+      "intro": "En Serenia entendemos que la información sobre la ubicación y rutina de un adulto mayor es especialmente sensible. Esta Política de Privacidad describe el tratamiento de datos personales realizado a través de Famicare, en concordancia con la Ley N.° 29733 (Ley de Protección de Datos Personales del Perú) y su reglamento.",
+      "sections": [
+        {
+          "title": "Responsable del tratamiento",
+          "paragraphs": [
+            "El responsable del tratamiento de los datos personales recopilados mediante la plataforma Famicare es Serenia, con correo electrónico de contacto oficial contacto@serenia.pe."
+          ]
+        },
+        {
+          "title": "Datos personales que recopilamos",
+          "paragraphs": [
+            "Recopilamos únicamente los datos estrictamente necesarios para brindar el servicio de acompañamiento y seguridad:"
+          ],
+          "bullets": [
+            "Datos de cuenta e identificación: nombre, correo electrónico, contraseña cifrada y rol dentro de la red de cuidado.",
+            "Datos de geolocalización y dispositivo: coordenadas GPS en tiempo real e historial reciente, perímetros de zonas seguras configuradas, nivel de batería y estado de conexión del dispositivo vinculado.",
+            "Registro de alertas y actividad: avisos por salida o ingreso a zonas seguras, inactividad prolongada y activaciones del botón de ayuda.",
+            "Datos de suscripción: plan contratado e identificadores de transacción procesados mediante pasarelas de pago seguras (Serenia no almacena datos completos de tarjetas bancarias)."
+          ]
+        },
+        {
+          "title": "Finalidad del tratamiento",
+          "paragraphs": ["Los datos recopilados se utilizan exclusivamente para:"],
+          "bullets": [
+            "Mostrar la ubicación y estado del dispositivo a los integrantes autorizados de la red familiar.",
+            "Emitir alertas oportunas ante eventos configurados o solicitudes de ayuda.",
+            "Gestionar roles, permisos, soporte técnico y suscripciones activas.",
+            "Garantizar la seguridad informática, integridad y mejora continua de la plataforma."
+          ]
+        },
+        {
+          "title": "Confidencialidad y no comercialización",
+          "paragraphs": [
+            "Serenia no vende, alquila ni cede datos personales ni historiales de ubicación a terceros con fines publicitarios o comerciales.",
+            "La información solo podrá ser compartida con proveedores tecnológicos esenciales para la operación del servicio (infraestructura en la nube, servicios de mapas, notificaciones y pasarelas de pago) bajo estrictos acuerdos de confidencialidad, o ante requerimiento legal de autoridad competente."
+          ]
+        },
+        {
+          "title": "Seguridad y conservación de los datos",
+          "paragraphs": [
+            "Implementamos medidas técnicas y organizativas de seguridad, incluyendo cifrado de comunicaciones (HTTPS/TLS), autenticación mediante tokens seguros y control de acceso basado en roles dentro de cada red de cuidado.",
+            "Los datos se conservan mientras la cuenta permanezca activa o durante el tiempo necesario para cumplir obligaciones legales y resolver incidencias."
+          ]
+        },
+        {
+          "title": "Derechos de los titulares",
+          "paragraphs": [
+            "Los titulares de los datos personales (cuidadores y adultos mayores, directamente o mediante representante autorizado) pueden ejercer en cualquier momento sus derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO), así como revocar su consentimiento, enviando una solicitud a contacto@serenia.pe."
+          ]
+        }
+      ]
+    }
   }
 }

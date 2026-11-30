@@ -3,7 +3,7 @@
 
     <div class="footer__top">
       <div>
-        <a class="footer__brand" href="#inicio">
+        <a class="footer__brand" [routerLink]="['/']" fragment="inicio">
           <span class="footer__mark"><app-icon name="heart" [size]="19"></app-icon></span>
           <span class="footer__name">Famicare</span>
         </a>
@@ -11,14 +11,35 @@
       </div>
 
       <nav class="footer__links">
-        @for (link of links; track link.href) {
-          <a class="footer-link" [href]="link.href">{{ link.labelKey | translate }}</a>
+        @for (link of links; track link.fragment) {
+          <a class="footer-link" [routerLink]="['/']" [fragment]="link.fragment">
+            {{ link.labelKey | translate }}
+          </a>
         }
       </nav>
     </div>
 
     <div class="footer__bottom">
       <p>{{ 'footer.copyright' | translate: { year: year } }}</p>
+
+      <nav class="footer__legal" [attr.aria-label]="'footer.legalAriaLabel' | translate">
+        <a
+          class="footer__legal-link"
+          routerLink="/terms"
+          routerLinkActive="footer__legal-link--active"
+        >
+          {{ 'footer.legal.terms' | translate }}
+        </a>
+        <span class="footer__legal-sep" aria-hidden="true">·</span>
+        <a
+          class="footer__legal-link"
+          routerLink="/privacy"
+          routerLinkActive="footer__legal-link--active"
+        >
+          {{ 'footer.legal.privacy' | translate }}
+        </a>
+      </nav>
+
       <p>{{ 'footer.tagline' | translate }}</p>
     </div>
 

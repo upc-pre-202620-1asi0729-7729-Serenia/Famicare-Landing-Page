@@ -10,8 +10,13 @@ import { provideHttpClient } from '@angular/common/http';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    // anchorScrolling: permite que los enlaces #beneficios, #acceso... de la landing hagan scroll
-    provideRouter(routes, withInMemoryScrolling({ anchorScrolling: 'enabled' })),
+    provideRouter(
+      routes,
+      withInMemoryScrolling({
+        anchorScrolling: 'enabled',
+        scrollPositionRestoration: 'enabled',
+      }),
+    ),
     // El header es fijo (5rem): el router deja las secciones justo debajo de él al saltar a un ancla.
     provideAppInitializer(() => inject(ViewportScroller).setOffset([0, 80])),
     provideAnimations(),
@@ -19,12 +24,10 @@ export const appConfig: ApplicationConfig = {
     provideTranslateService({
       loader: provideTranslateHttpLoader({
         prefix: './i18n/',
-        suffix: '.json'
+        suffix: '.json',
       }),
-      // La landing está escrita en español: es el idioma inicial y el de respaldo.
       lang: 'es',
       fallbackLang: 'es',
-    })
-
-  ]
+    }),
+  ],
 };
