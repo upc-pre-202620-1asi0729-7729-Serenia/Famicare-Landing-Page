@@ -221,7 +221,136 @@
       "about": "Serenia",
       "team": "Team"
     },
+    "legalAriaLabel": "Legal links",
+    "legal": {
+      "terms": "Terms & conditions",
+      "privacy": "Privacy policy"
+    },
     "copyright": "© {{year}} Serenia. All rights reserved.",
     "tagline": "Designed with respect, clarity and care."
+  },
+  "legal": {
+    "backHome": "Back to home",
+    "lastUpdated": "Last updated: November 2026",
+    "contactBox": {
+      "title": "Have any questions about these policies?",
+      "text": "Reach out directly and the Serenia team will get back to you shortly."
+    },
+    "terms": {
+      "metaTitle": "Terms & Conditions · Famicare",
+      "badge": "Legal · Serenia",
+      "titleStart": "Terms &",
+      "titleHighlight": "conditions.",
+      "subtitle": "General terms governing access to and use of the Famicare platform, built by Serenia for connected older-adult care.",
+      "intro": "Welcome to Famicare. By registering an account, creating a care network, or using our web application and paired devices, you agree to these Terms & Conditions. Please read them carefully before using the service.",
+      "sections": [
+        {
+          "title": "Scope of the service",
+          "paragraphs": [
+            "Famicare is a technology platform operated by Serenia that allows authorized relatives and caregivers to view an older adult's real-time location, configure safe zones, monitor paired IoT device status, and receive timely alerts.",
+            "The service is designed exclusively for family support and everyday peace of mind while respecting the dignity and autonomy of the person being cared for."
+          ]
+        },
+        {
+          "title": "Non-medical nature & emergencies",
+          "paragraphs": [
+            "Famicare is a family coordination and support tool; it is not a certified medical device and does not replace professional healthcare, clinical diagnosis, or public emergency services.",
+            "In the event of a medical emergency or imminent danger, users must immediately contact local emergency responders."
+          ]
+        },
+        {
+          "title": "Registration, care network & consent",
+          "paragraphs": [
+            "Using Famicare requires creating an account with accurate details and keeping login credentials confidential. The care network administrator is responsible for managing permissions for invited caregivers."
+          ],
+          "bullets": [
+            "The account holder confirms they have obtained informed consent from the older adult (or their legal representative under applicable law) to pair the device and share location data within the care network.",
+            "Using Famicare to track individuals without their knowledge or lawful authorization is strictly prohibited.",
+            "Serenia may suspend or terminate accounts involved in misuse, fraud, or unlawful activity."
+          ]
+        },
+        {
+          "title": "Subscription plans & billing",
+          "paragraphs": [
+            "Famicare offers flexible plans tailored to each family: Free Plan (no cost, 1 older adult and 1 additional caregiver), Plus Plan (S/ 9.90/month, up to 10 additional caregivers), and Premium Plan (S/ 18.90/month, unlimited additional caregivers)."
+          ],
+          "bullets": [
+            "Paid plans are billed monthly and renew automatically unless canceled prior to the next billing cycle.",
+            "Any pricing updates will be communicated in advance through the platform or via your registered email address."
+          ]
+        },
+        {
+          "title": "Intellectual property & availability",
+          "paragraphs": [
+            "All software, source code, visual design, logos, trademarks (Serenia and Famicare), and platform content are the exclusive property of Serenia and are protected by applicable intellectual property laws.",
+            "Location accuracy and alert delivery depend on external factors such as GPS signal, cellular connectivity, device battery level, and third-party infrastructure. While Serenia strives for high availability, uninterrupted operation cannot be guaranteed at all times."
+          ]
+        },
+        {
+          "title": "Updates & contact",
+          "paragraphs": [
+            "Serenia may update these Terms & Conditions to reflect product improvements or regulatory changes. For legal inquiries, support, or account requests, contact us at contacto@serenia.pe."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy · Famicare",
+      "badge": "Privacy & data · Serenia",
+      "titleStart": "Privacy",
+      "titleHighlight": "policy.",
+      "subtitle": "How we collect, safeguard, and use your family's information in Famicare with transparency and respect.",
+      "intro": "At Serenia, we recognize that information regarding an older adult's location and daily routine is deeply sensitive. This Privacy Policy explains how personal data is processed across Famicare in compliance with Peruvian Law No. 29733 (Personal Data Protection Law) and applicable regulations.",
+      "sections": [
+        {
+          "title": "Data controller",
+          "paragraphs": [
+            "The data controller responsible for personal information collected through the Famicare platform is Serenia, reachable at our official contact address contacto@serenia.pe."
+          ]
+        },
+        {
+          "title": "Personal data we collect",
+          "paragraphs": [
+            "We collect only the information strictly necessary to deliver our care and safety features:"
+          ],
+          "bullets": [
+            "Account & identity data: name, email address, encrypted password, and role within the care network.",
+            "Location & device telemetry: real-time GPS coordinates and recent history, configured safe-zone perimeters, battery level, and connection status of the paired device.",
+            "Alerts & activity logs: notifications triggered by safe-zone entries/exits, prolonged inactivity, and help-button activations.",
+            "Subscription data: selected plan and transaction identifiers processed through secure payment gateways (Serenia does not store full payment card numbers)."
+          ]
+        },
+        {
+          "title": "Purpose of processing",
+          "paragraphs": ["Collected data is used solely to:"],
+          "bullets": [
+            "Display real-time location and device status to authorized members of the family care network.",
+            "Deliver timely notifications for configured events or help requests.",
+            "Manage caregiver roles, permissions, technical support, and active subscriptions.",
+            "Maintain platform security, integrity, and continuous service improvement."
+          ]
+        },
+        {
+          "title": "Confidentiality & zero data sales",
+          "paragraphs": [
+            "Serenia never sells, rents, or trades personal data or location history to third parties for advertising or marketing purposes.",
+            "Data is shared only with essential infrastructure providers required to operate the service (cloud hosting, mapping services, notifications, and payment processors) under strict confidentiality obligations, or when legally required by competent authorities."
+          ]
+        },
+        {
+          "title": "Data security & retention",
+          "paragraphs": [
+            "We apply technical and organizational safeguards including encrypted transport (HTTPS/TLS), token-based authentication, and role-based access control within each care network.",
+            "Personal data is retained while your account remains active or as required to fulfill legal obligations and resolve support inquiries."
+          ]
+        },
+        {
+          "title": "Your privacy rights",
+          "paragraphs": [
+            "Data subjects (caregivers and older adults, directly or through an authorized representative) may exercise their rights of Access, Rectification, Cancellation, and Opposition (ARCO), or withdraw consent at any time, by emailing contacto@serenia.pe."
+          ]
+        }
+      ]
+    }
   }
 }
