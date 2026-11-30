@@ -1,0 +1,67 @@
+<header class="site-header">
+  <nav class="site-nav fc-container" [attr.aria-label]="'nav.ariaLabel' | translate">
+    <a class="brand" [routerLink]="['/']" fragment="inicio" (click)="closeMenu()">
+      <span class="brand__mark"><app-icon name="heart" [size]="19"></app-icon></span>
+      <span class="brand__name">Fami<span class="brand__accent">care</span></span>
+    </a>
+
+    <div class="site-nav__links">
+      @for (item of navItems; track item.fragment) {
+        <a class="nav-link" [routerLink]="['/']" [fragment]="item.fragment">
+          {{ item.labelKey | translate }}
+        </a>
+      }
+    </div>
+
+    <div class="site-nav__actions">
+      <app-language-switcher></app-language-switcher>
+
+      <a
+        class="button-primary site-nav__cta"
+        [href]="appLoginUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ 'nav.cta' | translate }}
+        <app-icon name="arrow" [size]="18"></app-icon>
+      </a>
+
+      <button
+        type="button"
+        class="menu-btn"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="mobile-menu"
+        [attr.aria-label]="(menuOpen() ? 'nav.closeMenu' : 'nav.openMenu') | translate"
+      >
+        <app-icon [name]="menuOpen() ? 'x' : 'menu'"></app-icon>
+      </button>
+    </div>
+  </nav>
+
+  @if (menuOpen()) {
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu__inner">
+        @for (item of navItems; track item.fragment) {
+          <a
+            class="mobile-menu__link"
+            [routerLink]="['/']"
+            [fragment]="item.fragment"
+            (click)="closeMenu()"
+          >
+            {{ item.labelKey | translate }}
+          </a>
+        }
+        <a
+          class="button-primary mobile-menu__cta"
+          [href]="appLoginUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          (click)="closeMenu()"
+        >
+          {{ 'nav.cta' | translate }}
+        </a>
+      </div>
+    </div>
+  }
+</header>

@@ -1,0 +1,104 @@
+<div class="landing">
+  <site-header></site-header>
+
+  <main class="legal-page">
+    <div class="legal-page__orb legal-page__orb--left"></div>
+    <div class="legal-page__orb legal-page__orb--right"></div>
+
+    <div class="fc-container legal-page__inner">
+      <div class="legal-page__topbar">
+        <a class="legal-back" [routerLink]="['/']">
+          <span class="legal-back__icon"><app-icon name="arrow" [size]="16"></app-icon></span>
+          {{ 'legal.backHome' | translate }}
+        </a>
+
+        <div class="legal-tabs" role="tablist">
+          <a
+            class="legal-tab"
+            routerLink="/terms"
+            routerLinkActive="legal-tab--active"
+          >
+            {{ 'footer.legal.terms' | translate }}
+          </a>
+          <a
+            class="legal-tab"
+            routerLink="/privacy"
+            routerLinkActive="legal-tab--active"
+          >
+            {{ 'footer.legal.privacy' | translate }}
+          </a>
+        </div>
+      </div>
+
+      <header class="legal-hero">
+        <div class="eyebrow">
+          <app-icon name="shield" [size]="15"></app-icon>
+          {{ 'legal.' + page() + '.badge' | translate }}
+        </div>
+
+        <h1 class="section-title legal-hero__title">
+          {{ 'legal.' + page() + '.titleStart' | translate }}
+          <span class="accent-serif accent-coral">
+            {{ 'legal.' + page() + '.titleHighlight' | translate }}
+          </span>
+        </h1>
+
+        <p class="section-copy legal-hero__subtitle">
+          {{ 'legal.' + page() + '.subtitle' | translate }}
+        </p>
+
+        <div class="legal-hero__meta">
+          <span>{{ 'legal.lastUpdated' | translate }}</span>
+          <span class="legal-hero__dot" aria-hidden="true">·</span>
+          <a class="legal-hero__email" [href]="'mailto:' + contactEmail">{{ contactEmail }}</a>
+        </div>
+      </header>
+
+      <article class="legal-card">
+        <p class="legal-card__intro">
+          {{ 'legal.' + page() + '.intro' | translate }}
+        </p>
+
+        <div class="legal-sections">
+          @for (sec of sections(); track sec.title; let i = $index) {
+            <section class="legal-section">
+              <div class="legal-section__head">
+                <span class="legal-section__num">{{ (i + 1).toString().padStart(2, '0') }}</span>
+                <h2 class="legal-section__title">{{ sec.title }}</h2>
+              </div>
+
+              <div class="legal-section__body">
+                @for (paragraph of sec.paragraphs; track paragraph) {
+                  <p>{{ paragraph }}</p>
+                }
+
+                @if (sec.bullets && sec.bullets.length > 0) {
+                  <ul class="legal-list">
+                    @for (bullet of sec.bullets; track bullet) {
+                      <li>
+                        <span class="legal-list__bullet" aria-hidden="true"></span>
+                        <span>{{ bullet }}</span>
+                      </li>
+                    }
+                  </ul>
+                }
+              </div>
+            </section>
+          }
+        </div>
+
+        <div class="legal-contact">
+          <div>
+            <p class="legal-contact__title">{{ 'legal.contactBox.title' | translate }}</p>
+            <p class="legal-contact__text">{{ 'legal.contactBox.text' | translate }}</p>
+          </div>
+          <a class="button-secondary legal-contact__btn" [href]="'mailto:' + contactEmail">
+            {{ contactEmail }}
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer-section></footer-section>
+</div>
