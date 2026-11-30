@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { SiteHeaderComponent } from '../site-header/site-header.component';
 import { HeroSectionComponent } from '../hero-section/hero-section.component';
 import { HighlightsSectionComponent } from '../highlights-section/highlights-section.component';
 import { FeaturesSectionComponent } from '../features-section/features-section.component';
@@ -15,6 +16,7 @@ import { FooterSection } from '../footer-section/footer-section.component';
 @Component({
   selector: 'app-layout',
   imports: [
+    SiteHeaderComponent,
     HeroSectionComponent,
     HighlightsSectionComponent,
     FeaturesSectionComponent,
